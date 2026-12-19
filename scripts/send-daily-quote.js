@@ -33,7 +33,7 @@ function todaysQuote(quotes) {
 // starts ~40 min early and we wait here until the exact send time.
 // Send time: 15:00 UTC = 8:00 AM Arizona (no DST). If the run starts after
 // this time (or more than 90 min before it), we send immediately.
-const SEND_HOUR_UTC = 15;
+const SEND_HOUR_UTC = 16;
 const SEND_MINUTE_UTC = 0;
 
 async function waitUntilSendTime() {
